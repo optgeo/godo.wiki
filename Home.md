@@ -12,6 +12,7 @@ Let's have object storage in-house using [MinIO, Enterprise Grade Open Source Ob
 
 ### Project values
 - We prefer open collaboration.
+- It's easier to ask for forgiveness than it is to get permission.
 
 ### Project target
 - Practical 30TB in-house object storage before 2023-10.
