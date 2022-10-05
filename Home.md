@@ -1,0 +1,24 @@
+# godo
+Project Godo (合同計画): shared in-house object storage PoC
+
+## Vision, Mission, and Values
+### Project vision
+We need 100 times bigger, 100 times slower, and a little bit cheaper single storage to work with point-cloud data and 3D city models. 
+
+### Project mission
+Let's have object storage in-house using [MinIO, Enterprise Grade Open Source Object Storage](https://min.io/). 
+
+### Project values
+- We prefer open collaboration.
+
+## Hardware arrangement
+
+## Fine print
+### About this project
+This is a part of UN Open GIS Initiative DWG7 Objective 2: "Operationalize GSI vector tiles in distributed hosting environments".
+
+### About the social preview image
+It is [Piriform storage jar](https://www.metmuseum.org/art/collection/search/548650) from The Met Collection.
+
+### About the name
+Godo (合同) means joint, combined, or united in Japanese language. 
