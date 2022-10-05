@@ -1,6 +1,8 @@
 # godo
 Project Godo (合同計画): shared in-house object storage PoC
 
+![social preview image](https://repository-images.githubusercontent.com/546282618/c61963a5-3f26-4e24-88c8-6fd556090fce)
+
 ## Vision, Mission, and Values
 ### Project vision
 We need 100 times bigger, 100 times slower, and a little bit cheaper single storage to work with point-cloud data and 3D city models. 
