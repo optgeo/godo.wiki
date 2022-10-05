@@ -14,6 +14,29 @@ Let's have object storage in-house using [MinIO, Enterprise Grade Open Source Ob
 - We prefer open collaboration.
 
 ## Hardware arrangement
+### Raspberry Pi 4B
+- `m347` (*.*.*.90) - as a `minio` server
+- `m356` (*.*.*.91)
+- `m358` (*.*.*.92) - tentatively labelled 'AP'
+
+We installed `Raspberry Pi OS Lite (64-bit)` with telemetry disabled. This means we use the `aarch64` system. 
+
+### USB HDD (IO DATA HDCL-UT2.0K)
+- GODO1
+- GODO2
+- GODO3
+- GODO4
+
+MinIO strongly recommends direct-attached JBOD arrays with XFS-formatted disks. We needed to install `xfsprogs` for tools such as `mkfs.xfs`.
+
+## Set-up tips
+### Install `minio`
+```zsh
+```
+
+### Install `mc`
+```zsh
+```
 
 ## Fine print
 ### About this project
