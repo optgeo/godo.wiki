@@ -13,6 +13,10 @@ Let's have object storage in-house using [MinIO, Enterprise Grade Open Source Ob
 ### Project values
 - We prefer open collaboration.
 
+### Project target
+- Practical 30TB in-house object storage before 2023-10.
+- Practical 500TB in-house object storage before 2024-10.
+
 ## Hardware arrangement
 ### Raspberry Pi 4B
 - `m347` (*.*.*.90) - as a `minio` server
