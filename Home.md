@@ -20,9 +20,9 @@ Let's have object storage in-house using [MinIO, Enterprise Grade Open Source Ob
 
 ## Hardware arrangement
 ### Raspberry Pi 4B
-- `m347` (*.*.*.90) - as a `minio` server
-- `m356` (*.*.*.91)
-- `m358` (*.*.*.92) - tentatively labelled 'AP'
+- `m347` ([  ].[  ].[  ].90) - as a `minio` server
+- `m356` ([  ].[  ].[  ].91)
+- `m358` ([  ].[  ].[  ].92) - tentatively labelled 'AP'
 
 We installed `Raspberry Pi OS Lite (64-bit)` with telemetry disabled. This means we use the `aarch64` system. 
 
@@ -36,12 +36,55 @@ MinIO strongly recommends direct-attached JBOD arrays with XFS-formatted disks. 
 
 ## Set-up tips
 ### Install `minio`
+
+
 ```zsh
+wget https://dl.min.io/server/minio/release/linux-arm64/minio
+chmod +x minio
+sudo mv minio /usr/local/bin
 ```
 
+`minio` was 94MB. 
+
 ### Install `mc`
+Because we use `aarch64` system, we download the tool from `linux-arm64` directory.
+
 ```zsh
+wget https://dl.min.io/client/mc/release/linux-arm64/mc
+chmod +x mc
+sudo mv mc /usr/local/bin
 ```
+
+`mc` was 22MB.
+
+### Static IP configuration
+```zsh
+sudo vi /etc/dhcpcd.conf
+sudo ifconfig eth0 down
+sudo ifconfig eth0 up
+```
+
+We changed/added the following settings for `eth0`:
+
+```
+interface eth0
+static ip_adddress=[  ].[  ].[  ].90/24
+static routers=[  ].[  ].[  ].254
+static domain_name_servers=[  ].[  ].[  ].10 8.8.8.8 fd51:42f8:caae:d92e::1
+```
+
+### Format the disk
+```zsh
+sudo fdisk -l
+sudo mkfs.xfs -f /dev/sda -L GODO1
+...
+```
+
+### Other software added to the system
+- `tmux`
+- `ruby`
+- `pdal`
+- `gdal-bin`
 
 ## Fine print
 ### About this project
