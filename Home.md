@@ -27,10 +27,10 @@ Let's have object storage in-house using [MinIO, Enterprise Grade Open Source Ob
 We installed `Raspberry Pi OS Lite (64-bit)` with telemetry disabled. This means we use the `aarch64` system. 
 
 ### USB HDD (IO DATA HDCL-UT2.0K)
-- GODO1 as /dev/sda -> /home/pi/minio/godo1
-- GODO2 as /dev/sdb -> /home/pi/minio/godo2
-- GODO3 as /dev/sdc -> /home/pi/minio/godo3
-- GODO4 as /dev/sdd -> /home/pi/minio/godo4
+- `GODO1` as `/dev/sda` -> `/home/pi/minio/godo1`
+- `GODO2` as `/dev/sdb` -> `/home/pi/minio/godo2`
+- `GODO3` as `/dev/sdc` -> `/home/pi/minio/godo3`
+- `GODO4` as `/dev/sdd` -> `/home/pi/minio/godo4`
 
 MinIO strongly recommends direct-attached JBOD arrays with XFS-formatted disks. We needed to install `xfsprogs` for tools such as `mkfs.xfs`.
 
