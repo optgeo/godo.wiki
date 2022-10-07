@@ -94,4 +94,4 @@ This is a part of UN Open GIS Initiative DWG7 Objective 2: "Operationalize GSI v
 It is [Piriform storage jar](https://www.metmuseum.org/art/collection/search/548650) from The Met Collection.
 
 ### About the name
-Godo (合同) means joint, combined, or united in the Japanese language. For example, a government complex is 合同庁舎 in Japanese.
+Godo (合同) means joint, combined, or united in the Japanese language. For example, a government complex is 合同庁舎 (godochosha) in Japanese.
