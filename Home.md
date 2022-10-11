@@ -19,6 +19,8 @@ Let's have object storage in-house using [MinIO, Enterprise Grade Open Source Ob
 - Practical 500TB in-house object storage before 2024-10.
 
 ## Hardware arrangement
+![godo](https://user-images.githubusercontent.com/18297/194972079-c0f9ccfb-fd9d-4948-b245-39aadeaf7a89.jpg)
+
 ### Raspberry Pi 4B
 - `m347` ([  ].[  ].[  ].90) - as a `minio` server
 - `m356` ([  ].[  ].[  ].91)
